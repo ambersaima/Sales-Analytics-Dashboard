@@ -53,7 +53,6 @@ export default function Login({ onLogin }) {
           {error && <p role="alert" className="login-error">{error}</p>}
           <button className="login-submit" type="submit">Sign in <ArrowRight size={18}/></button>
         </form>
-        <p className="login-disclaimer">Enter your own email and password to open the dashboard. This is a frontend-only demo sign-in: it checks the input format but does not verify an account with a server. Do not use a real or reused password.</p>
       </div>
     </section>
   </main>
