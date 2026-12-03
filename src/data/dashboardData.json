@@ -1,0 +1,282 @@
+{
+  "months": [
+    {
+      "month": "Jan",
+      "year": 2026,
+      "sales": 720000,
+      "revenue": 590000,
+      "orders": 172,
+      "customers": 124,
+      "categories": {
+        "Electronics": 38,
+        "Fashion": 26,
+        "Home & Living": 22,
+        "Others": 14
+      }
+    },
+    {
+      "month": "Feb",
+      "year": 2026,
+      "sales": 810000,
+      "revenue": 650000,
+      "orders": 188,
+      "customers": 136,
+      "categories": {
+        "Electronics": 40,
+        "Fashion": 25,
+        "Home & Living": 21,
+        "Others": 14
+      }
+    },
+    {
+      "month": "Mar",
+      "year": 2026,
+      "sales": 930000,
+      "revenue": 760000,
+      "orders": 205,
+      "customers": 148,
+      "categories": {
+        "Electronics": 39,
+        "Fashion": 28,
+        "Home & Living": 20,
+        "Others": 13
+      }
+    },
+    {
+      "month": "Apr",
+      "year": 2026,
+      "sales": 1020000,
+      "revenue": 820000,
+      "orders": 219,
+      "customers": 157,
+      "categories": {
+        "Electronics": 41,
+        "Fashion": 27,
+        "Home & Living": 19,
+        "Others": 13
+      }
+    },
+    {
+      "month": "May",
+      "year": 2026,
+      "sales": 1180000,
+      "revenue": 960000,
+      "orders": 236,
+      "customers": 169,
+      "categories": {
+        "Electronics": 42,
+        "Fashion": 29,
+        "Home & Living": 18,
+        "Others": 11
+      }
+    },
+    {
+      "month": "Jun",
+      "year": 2026,
+      "sales": 850000,
+      "revenue": 620000,
+      "orders": 184,
+      "customers": 132,
+      "categories": {
+        "Electronics": 40,
+        "Fashion": 30,
+        "Home & Living": 20,
+        "Others": 10
+      }
+    },
+    {
+      "month": "Jul",
+      "year": 2026,
+      "sales": 1000000,
+      "revenue": 750000,
+      "orders": 201,
+      "customers": 145,
+      "categories": {
+        "Electronics": 41,
+        "Fashion": 29,
+        "Home & Living": 19,
+        "Others": 11
+      }
+    },
+    {
+      "month": "Aug",
+      "year": 2026,
+      "sales": 1280000,
+      "revenue": 980000,
+      "orders": 224,
+      "customers": 161,
+      "categories": {
+        "Electronics": 40,
+        "Fashion": 30,
+        "Home & Living": 20,
+        "Others": 10
+      }
+    },
+    {
+      "month": "Sep",
+      "year": 2026,
+      "sales": 1420000,
+      "revenue": 1120000,
+      "orders": 239,
+      "customers": 173,
+      "categories": {
+        "Electronics": 42,
+        "Fashion": 29,
+        "Home & Living": 19,
+        "Others": 10
+      }
+    },
+    {
+      "month": "Oct",
+      "year": 2026,
+      "sales": 1610000,
+      "revenue": 1360000,
+      "orders": 251,
+      "customers": 184,
+      "categories": {
+        "Electronics": 41,
+        "Fashion": 30,
+        "Home & Living": 19,
+        "Others": 10
+      }
+    },
+    {
+      "month": "Nov",
+      "year": 2026,
+      "sales": 1840000,
+      "revenue": 1842000,
+      "orders": 248,
+      "customers": 192,
+      "categories": {
+        "Electronics": 40,
+        "Fashion": 30,
+        "Home & Living": 20,
+        "Others": 10
+      }
+    },
+    {
+      "month": "Dec",
+      "year": 2026,
+      "sales": 1970000,
+      "revenue": 1920000,
+      "orders": 276,
+      "customers": 205,
+      "categories": {
+        "Electronics": 43,
+        "Fashion": 28,
+        "Home & Living": 19,
+        "Others": 10
+      }
+    }
+  ],
+  "transactions": [
+    {
+      "initials": "PS",
+      "customer": "Priya Sharma",
+      "product": "boAt Airdopes 141",
+      "amount": 1299,
+      "status": "Completed",
+      "date": "Nov 20, 2026",
+      "category": "Electronics"
+    },
+    {
+      "initials": "RK",
+      "customer": "Rahul Kulkarni",
+      "product": "Noise ColorFit Smartwatch",
+      "amount": 2499,
+      "status": "Completed",
+      "date": "Nov 20, 2026",
+      "category": "Electronics"
+    },
+    {
+      "initials": "AD",
+      "customer": "Anjali Deshmukh",
+      "product": "Portronics SoundDrum Speaker",
+      "amount": 1899,
+      "status": "Pending",
+      "date": "Nov 19, 2026",
+      "category": "Electronics"
+    },
+    {
+      "initials": "VK",
+      "customer": "Vikram Patil",
+      "product": "Portronics Laptop Stand",
+      "amount": 799,
+      "status": "Completed",
+      "date": "Nov 19, 2026",
+      "category": "Home & Living"
+    },
+    {
+      "initials": "MN",
+      "customer": "Meera Nair",
+      "product": "Campus Casual Sneakers",
+      "amount": 1599,
+      "status": "Processing",
+      "date": "Nov 18, 2026",
+      "category": "Fashion"
+    },
+    {
+      "initials": "AS",
+      "customer": "Arjun Singh",
+      "product": "Philips LED Desk Lamp",
+      "amount": 999,
+      "status": "Completed",
+      "date": "Nov 17, 2026",
+      "category": "Home & Living"
+    },
+    {
+      "initials": "FK",
+      "customer": "Fatima Khan",
+      "product": "Prestige Electric Kettle",
+      "amount": 1499,
+      "status": "Completed",
+      "date": "Oct 28, 2026",
+      "category": "Home & Living"
+    },
+    {
+      "initials": "RG",
+      "customer": "Rohan Gupta",
+      "product": "JBL Go Essential Speaker",
+      "amount": 2299,
+      "status": "Pending",
+      "date": "Oct 25, 2026",
+      "category": "Electronics"
+    },
+    {
+      "initials": "SI",
+      "customer": "Sneha Iyer",
+      "product": "W Women Kurta Set",
+      "amount": 1799,
+      "status": "Completed",
+      "date": "Sep 14, 2026",
+      "category": "Fashion"
+    },
+    {
+      "initials": "AM",
+      "customer": "Aarav Mehta",
+      "product": " boAt Rockerz Headphones",
+      "amount": 1999,
+      "status": "Completed",
+      "date": "Aug 09, 2026",
+      "category": "Electronics"
+    },
+    {
+      "initials": "SK",
+      "customer": "Sana Shaikh",
+      "product": "Milton Water Bottle",
+      "amount": 599,
+      "status": "Processing",
+      "date": "Jul 18, 2026",
+      "category": "Home & Living"
+    },
+    {
+      "initials": "DP",
+      "customer": "Dev Patel",
+      "product": "Fastrack Sunglasses",
+      "amount": 1299,
+      "status": "Completed",
+      "date": "Jun 11, 2026",
+      "category": "Fashion"
+    }
+  ]
+}
